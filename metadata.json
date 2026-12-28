@@ -1,0 +1,6 @@
+{
+  "name": "Apex Horizon F1",
+  "description": "Mobile-first landscape 3D Formula 1 arcade racer with customizable cars, endless biome circuits, touch control editor, offline-first play, and friends multiplayer rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

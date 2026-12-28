@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Apex Horizon F1</string>
+    <string name="rotate_to_landscape_title">Landscape Mode Required</string>
+    <string name="rotate_to_landscape_msg">Please rotate your phone to Landscape to play Apex Horizon F1 3D.</string>
+    <string name="play_cta">PLAY</string>
+    <string name="garage_title">GARAGE &amp; PADDOCK</string>
+    <string name="next_select_level">NEXT: SELECT LEVEL</string>
+    <string name="levels_title">GRAND PRIX ROADMAP</string>
+    <string name="friends_room_title">FRIENDS ROOM</string>
+    <string name="profile_title">DRIVER PROFILE</string>
+    <string name="controls_editor_title">CUSTOMIZE CONTROLS</string>
+    <string name="back_label">Back</string>
+    <string name="offline_badge">OFFLINE-FIRST</string>
+    <string name="online_badge">ONLINE</string>
+    <string name="brake_label">BRAKE</string>
+    <string name="drs_label">DRS/ERS</string>
+    <string name="wrong_way_warning">WRONG WAY</string>
+    <string name="paused_title">RACE PAUSED</string>
+    <string name="resume_cta">RESUME</string>
+    <string name="restart_cta">RESTART</string>
+    <string name="reset_default">Reset to Default</string>
+    <string name="save_layout">Save Layout</string>
+    <string name="cloud_oauth_notice">Cloud sign-in (Google / Facebook) and live online rooms require enabling Firebase or a backend server. All progress is safely saved locally in Guest Mode.</string>
+</resources>
